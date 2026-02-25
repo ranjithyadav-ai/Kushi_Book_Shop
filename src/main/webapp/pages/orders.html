@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kushi BookStore - Orders</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="nav-brand">
+        <span class="book-icon-small">📚</span>
+        <span>Kushi BookStore</span>
+    </div>
+    <div class="nav-menu">
+        <span class="welcome-user" id="welcomeUser"></span>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="books.html">Books</a>
+        <a href="orders.html" class="active">Orders</a>
+        <a href="#" onclick="handleLogout()">Logout</a>
+    </div>
+</nav>
+
+<div class="main-content">
+    <div class="header">
+        <h1>My Orders</h1>
+    </div>
+
+    <div id="ordersList" class="orders-list"></div>
+</div>
+
+<!-- Order Details Modal -->
+<div id="orderModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>Order Details</h2>
+            <span class="close" onclick="closeOrderDetails()">&times;</span>
+        </div>
+        <div class="modal-body" id="orderDetails"></div>
+    </div>
+</div>
+
+<script src="../js/app.js"></script>
+</body>
+</html>
